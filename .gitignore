@@ -1,0 +1,16 @@
+# Dependency folders
+node_modules/
+dist/
+
+# Environment and credentials
+.env
+
+
+# Editor and config files
+.vscode/
+temp/
+
+
+
+# Ignore all text files
+*.txt
